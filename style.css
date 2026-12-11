@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f5f5f5;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    background-color: white;
+    padding: 25px 20px;
+    border-radius: 37px;
+}
+
+.point {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.point__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.apple {
+    width: 30px;
+}
+
+.img {
+    width: 120px;
+    margin-top: 20px;
+}
+
+.rectangle {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.rect__flex {
+    max-width: 100%;
+}
+
+.description {
+    width: 100%;
+    margin-top: 30px;
+    padding: 47px 25px 30px;
+    background: #2E2F34;
+    color: #FFF;
+    border-radius: 37.634px;
+}
+
+.dfsticker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.headphones {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.sticker {
+    width: 38px;
+    margin-left: auto;
+}
+
+.type {
+    margin-top: 10px;
+    font-size: 13.172px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.about {
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.price {
+    color: #FFF;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.btn {
+    width: 200px;
+    margin-top: 20px;
+    padding: 14px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 30px;
+        font-family: 'Montserrat', sans-serif;
+
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #2929cc;
+}
